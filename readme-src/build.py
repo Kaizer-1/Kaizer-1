@@ -17,7 +17,7 @@ THESIS = ("Most of what I build sits around the model rather than inside it: rou
           "each question to the right source, spending compute only where it pays off, "
           "and checking answers before anyone relies on them.")
 FACTS = ("AI systems engineer in the final year of Information Science at RV College "
-         "of Engineering, Bengaluru. Currently a software intern at Galaxy Weblinks.")
+         "of Engineering, Bengaluru. Currently a Digital Technology intern at Baker Hughes.")
 RESULTS_INTRO = "Four things I made faster or cheaper. Pale is where each started, solid is where it ended up."
 # slug, name, caption, value, note, after as a fraction of before, low end of a before-range, link
 ROWS = [
